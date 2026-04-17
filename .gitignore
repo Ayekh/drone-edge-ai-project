@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter / misc
+.ipynb_checkpoints/
+
+# Logs
+logs/*.csv
+logs/*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+
+# Streamlit / temp
+.streamlit/secrets.toml
+
+# Large or generated binary files if you do not want them in repo
+# Uncomment if needed:
+# models/drone_rf_model.joblib
+# data/drone_security_dataset.csv
